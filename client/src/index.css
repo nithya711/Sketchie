@@ -1,0 +1,57 @@
+body {
+  margin: 0;
+  padding: 0;
+}
+
+.menu_container {
+  position: absolute;
+  top: 10px;
+  width: 350px;
+  left: calc(50% - 175px);
+  background: linear-gradient(145deg, rgba(255, 255, 255, 0.3), rgba(255, 255, 255, 0.1));
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.2);  
+  height: 60px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 10px;
+  border-radius: 15px;
+  border: 2.5px solid hsla(0, 0%, 0%, 0.5);
+  background-color:#7AB6E0;
+}
+
+.menu_button {
+  width: 40px;
+  height: 40px;
+  border-radius: 10px;
+  border: 2.5px solid #000;
+  background-color: #E8FDFF;
+  display: flex;
+  justify-content: center;
+  align-items: center;  
+  cursor: pointer;  
+  transition: all 0.3s ease-in-out;  
+  position: relative;
+}
+
+.menu_button:hover {
+  background: #C5D89D;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.4);
+}
+
+.menu_button_active {
+  width: 40px;
+  height: 40px;
+  border-radius: 8px;
+  background: #C5D89D;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.4);
+  border: 3px solid #000;
+  cursor: pointer;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.cursor {
+  transition: 0.1s;
+}
